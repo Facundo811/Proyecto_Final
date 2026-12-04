@@ -3,6 +3,19 @@
 
 Sistema de control de acceso que lee tarjetas RFID, valida permisos contra una tarjeta MicroSD y acciona un servomotor para abrir una puerta. Todo queda registrado con fecha y hora real en un archivo.
 
+## Datos de los estudiantes
+Genaro Pancaldo
+53174
+2R11
+GenaPancaldo 
+genaro.pancaldo@alumnos.frm.utn.edu.ar
+
+Facundo Ponzo
+53178
+2R11
+Facundo811
+facundo.ponzo@alumnos.frm.utn.edu.ar
+
 ## ¿Qué hace?
 * **Valida accesos:** Lee el UID de la tarjeta y revisa si está guardado en `usuarios.txt` dentro de la SD. Si coincide, mueve el servo a 90° por 3 segundos.
 * **Guarda un historial:** Cada lectura (permitida, denegada o manual) se anota en `registro.txt` con la hora del módulo RTC.
@@ -32,3 +45,4 @@ Además de las librerias nativas (`SPI`, `SD`, `Servo`), se necesita instalar de
 El código crea dos archivos automáticamente en la raíz de la memoria:
 * `usuarios.txt`: Lista de UIDs habilitados.
 * `registro.txt`: Log con formato `DD/MM/AAAA HH:MM:SS | UID: XX XX XX XX | ESTADO`.
+
